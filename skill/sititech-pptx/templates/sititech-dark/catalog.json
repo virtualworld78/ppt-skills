@@ -1,0 +1,364 @@
+{
+  "template": "sititech-dark",
+  "display_name": "Sititech Dark",
+  "version": "2026.1",
+  "description": "Premium all-dark Sititech template for keynotes, events and executive presentations",
+  "chart_palette": [
+    "#20A8E1",
+    "#7FD3F4",
+    "#F28C28",
+    "#3BB273",
+    "#C9D6DC",
+    "#F5C542"
+  ],
+  "chart_font": "Calibri",
+  "rules": [
+    "One key message per slide; write the title as a full sentence",
+    "Maximum 5 bullets per slide and 12 words per bullet",
+    "Use charts for numeric comparisons instead of bullet lists",
+    "Give a source for charts and tables with business data",
+    "Start with title_slide and end with closing",
+    "Use section_header between major sections of decks longer than 8 slides",
+    "The logo is part of every layout; never add it as content"
+  ],
+  "assets": {
+    "logo_white": "Sititech logo, white text version for dark backgrounds",
+    "mark_blue": "Sititech sail mark (icon only) in brand blue, transparent",
+    "banner_wide": "Wide Sititech brand banner with logo and sail rays"
+  },
+  "layouts": {
+    "title_slide": {
+      "layout_index": 0,
+      "layout_name": "Title Slide",
+      "enabled": true,
+      "use_when": "Opening slide with the deck title and a subtitle with audience and date",
+      "placeholders": {
+        "title": {
+          "idx": 0,
+          "type": "text",
+          "max_chars": 30
+        },
+        "subtitle": {
+          "idx": 1,
+          "type": "text",
+          "max_chars": 120
+        }
+      }
+    },
+    "agenda": {
+      "layout_index": 1,
+      "layout_name": "Agenda",
+      "enabled": true,
+      "use_when": "Agenda or overview listing 3-7 topics of the deck in order",
+      "placeholders": {
+        "title": {
+          "idx": 0,
+          "type": "text",
+          "max_chars": 20
+        },
+        "body": {
+          "idx": 1,
+          "type": "text",
+          "max_chars": 470,
+          "max_bullets": 8
+        }
+      }
+    },
+    "section_header": {
+      "layout_index": 2,
+      "layout_name": "Section Header",
+      "enabled": true,
+      "use_when": "Divider slide that introduces a new section of the deck",
+      "placeholders": {
+        "title": {
+          "idx": 0,
+          "type": "text",
+          "max_chars": 30
+        },
+        "subtitle": {
+          "idx": 1,
+          "type": "text",
+          "max_chars": 100
+        }
+      }
+    },
+    "title_and_content": {
+      "layout_index": 3,
+      "layout_name": "Title and Content",
+      "enabled": true,
+      "use_when": "Headline plus bullets, one chart, one table or one image",
+      "placeholders": {
+        "title": {
+          "idx": 0,
+          "type": "text",
+          "max_chars": 50
+        },
+        "content": {
+          "idx": 1,
+          "type": "content",
+          "max_chars": 820,
+          "max_bullets": 8
+        }
+      }
+    },
+    "title_chart_takeaways": {
+      "layout_index": 4,
+      "layout_name": "Title, Chart and Takeaways",
+      "enabled": true,
+      "use_when": "One chart on the left with 2-4 key takeaways in a panel on the right",
+      "placeholders": {
+        "title": {
+          "idx": 0,
+          "type": "text",
+          "max_chars": 50
+        },
+        "chart": {
+          "idx": 1,
+          "type": "content",
+          "max_chars": 490,
+          "max_bullets": 8
+        },
+        "takeaways": {
+          "idx": 2,
+          "type": "text",
+          "max_chars": 340,
+          "max_bullets": 8
+        }
+      }
+    },
+    "two_content": {
+      "layout_index": 5,
+      "layout_name": "Two Content",
+      "enabled": true,
+      "use_when": "Two equal columns side by side: text, chart, table or image in each",
+      "placeholders": {
+        "title": {
+          "idx": 0,
+          "type": "text",
+          "max_chars": 50
+        },
+        "left": {
+          "idx": 1,
+          "type": "content",
+          "max_chars": 390,
+          "max_bullets": 8
+        },
+        "right": {
+          "idx": 2,
+          "type": "content",
+          "max_chars": 390,
+          "max_bullets": 8
+        }
+      }
+    },
+    "comparison": {
+      "layout_index": 6,
+      "layout_name": "Comparison",
+      "enabled": true,
+      "use_when": "Compare two options, before/after or pros/cons, each with its own heading",
+      "placeholders": {
+        "title": {
+          "idx": 0,
+          "type": "text",
+          "max_chars": 50
+        },
+        "left_heading": {
+          "idx": 1,
+          "type": "text",
+          "max_chars": 40
+        },
+        "left": {
+          "idx": 2,
+          "type": "content",
+          "max_chars": 320,
+          "max_bullets": 8
+        },
+        "right_heading": {
+          "idx": 3,
+          "type": "text",
+          "max_chars": 40
+        },
+        "right": {
+          "idx": 4,
+          "type": "content",
+          "max_chars": 320,
+          "max_bullets": 8
+        }
+      }
+    },
+    "title_and_table": {
+      "layout_index": 7,
+      "layout_name": "Title and Table",
+      "enabled": true,
+      "use_when": "A larger data table with an optional source line",
+      "placeholders": {
+        "title": {
+          "idx": 0,
+          "type": "text",
+          "max_chars": 50
+        },
+        "table": {
+          "idx": 1,
+          "type": "table"
+        },
+        "source": {
+          "idx": 2,
+          "type": "text",
+          "max_chars": 170
+        }
+      }
+    },
+    "title_and_screenshot": {
+      "layout_index": 8,
+      "layout_name": "Title and Screenshot",
+      "enabled": true,
+      "use_when": "A single application or dashboard screenshot with a short caption",
+      "placeholders": {
+        "title": {
+          "idx": 0,
+          "type": "text",
+          "max_chars": 50
+        },
+        "screenshot": {
+          "idx": 1,
+          "type": "content",
+          "max_chars": 770,
+          "max_bullets": 8
+        },
+        "caption": {
+          "idx": 2,
+          "type": "text",
+          "max_chars": 120
+        }
+      }
+    },
+    "kpi": {
+      "layout_index": 9,
+      "layout_name": "KPI",
+      "enabled": true,
+      "use_when": "Three headline numbers, each with a short label explaining it",
+      "placeholders": {
+        "title": {
+          "idx": 0,
+          "type": "text",
+          "max_chars": 50
+        },
+        "kpi1_value": {
+          "idx": 13,
+          "type": "text",
+          "max_chars": 10
+        },
+        "kpi1_label": {
+          "idx": 14,
+          "type": "text",
+          "max_chars": 90
+        },
+        "kpi2_value": {
+          "idx": 15,
+          "type": "text",
+          "max_chars": 10
+        },
+        "kpi2_label": {
+          "idx": 16,
+          "type": "text",
+          "max_chars": 90
+        },
+        "kpi3_value": {
+          "idx": 17,
+          "type": "text",
+          "max_chars": 10
+        },
+        "kpi3_label": {
+          "idx": 18,
+          "type": "text",
+          "max_chars": 90
+        }
+      }
+    },
+    "quote": {
+      "layout_index": 10,
+      "layout_name": "Quote",
+      "enabled": true,
+      "use_when": "A single key statement or customer quote with attribution",
+      "placeholders": {
+        "message": {
+          "idx": 1,
+          "type": "text",
+          "max_chars": 190
+        },
+        "attribution": {
+          "idx": 2,
+          "type": "text",
+          "max_chars": 110
+        }
+      }
+    },
+    "title_only": {
+      "layout_index": 11,
+      "layout_name": "Title Only",
+      "enabled": true,
+      "use_when": "Headline with a free area below for one chart, table, KPI cards or process steps",
+      "placeholders": {
+        "title": {
+          "idx": 0,
+          "type": "text",
+          "max_chars": 50
+        },
+        "body": {
+          "idx": -1,
+          "type": "content",
+          "area": [
+            548640,
+            1440180,
+            11091672,
+            4812030
+          ],
+          "max_chars": 600,
+          "max_bullets": 6
+        }
+      }
+    },
+    "picture_with_caption": {
+      "layout_index": 12,
+      "layout_name": "Picture with Caption",
+      "enabled": true,
+      "use_when": "A photo or illustration on the left with explanatory text on the right",
+      "placeholders": {
+        "title": {
+          "idx": 0,
+          "type": "text",
+          "max_chars": 50
+        },
+        "picture": {
+          "idx": 1,
+          "type": "picture"
+        },
+        "body": {
+          "idx": 2,
+          "type": "text",
+          "max_chars": 440,
+          "max_bullets": 8
+        }
+      }
+    },
+    "closing": {
+      "layout_index": 13,
+      "layout_name": "Closing",
+      "enabled": true,
+      "use_when": "Final slide with thanks, next steps and contact details",
+      "placeholders": {
+        "title": {
+          "idx": 0,
+          "type": "text",
+          "max_chars": 30
+        },
+        "body": {
+          "idx": 1,
+          "type": "text",
+          "max_chars": 220,
+          "max_bullets": 4
+        }
+      }
+    }
+  }
+}

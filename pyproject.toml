@@ -1,0 +1,19 @@
+[project]
+name = "ppt-skills"
+version = "1.0.0"
+description = "Sititech PowerPoint skill for Claude.ai / Claude Desktop (executive-grade decks, customer templates, Excel charts)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "skill/sititech-pptx/scripts"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = [".work", "output", "dist"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003", "E501", "SIM108"]

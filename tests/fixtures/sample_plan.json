@@ -1,0 +1,25 @@
+{
+  "title": "Q3 2026 Business Review",
+  "template": "sititech-corporate",
+  "slides": [
+    {"layout": "title_slide", "content": {"title": "Q3 2026 Business Review", "subtitle": "Leadership team | October 2026"}},
+    {"layout": "title_only", "content": {"title": "Summary: Q3 revenue up 11% on EMEA strength", "body": {"kpis": [
+      {"value": "$4.9M", "label": "Q3 revenue", "delta": "+11% QoQ", "trend": "up"},
+      {"value": "38%", "label": "Gross margin", "delta": "-1.2 pts", "trend": "down"},
+      {"value": "92", "label": "Net promoter score", "delta": "flat", "trend": "flat"},
+      {"value": "14", "label": "New enterprise logos", "delta": "+5 vs Q2"}
+    ], "source": "Source: Finance close, Oct 2026"}}, "notes": "Lead with the answer."},
+    {"layout": "title_chart_takeaways", "content": {
+      "title": "Revenue has grown three quarters in a row",
+      "chart": {"type": "column", "categories": ["Q1", "Q2", "Q3"], "series": {"Revenue ($M)": [4.1, 4.4, 4.9]}, "data_labels": true, "number_format": "0.0", "legend": false, "source": "Source: Finance"},
+      "takeaways": ["EMEA added $0.3M", "APJ flat on hiring delays", "Americas recovering"]}},
+    {"layout": "title_and_table", "content": {"title": "EMEA now contributes 43% of revenue", "table": {"columns": ["Region", "Q3 ($M)", "Share"], "rows": [["EMEA", 2.1, "43%"], ["APJ", 1.5, "31%"], ["Americas", 1.3, "26%"], ["Total", 4.9, "100%"]], "total_row": true, "highlight_rows": [0]}, "source": "Source: Finance"}},
+    {"layout": "title_only", "content": {"title": "A four-step plan closes the APJ gap by Q1", "body": {"steps": [
+      {"title": "Hire", "text": "Fill 6 open sales roles"}, {"title": "Enable", "text": "Partner onboarding program"},
+      {"title": "Launch", "text": "Localized pricing in Japan"}, {"title": "Scale", "text": "Expand to 3 new markets"}]}}},
+    {"layout": "two_content", "content": {"title": "Budget bridge shows FX as the largest headwind", "left": {"type": "waterfall", "categories": ["Budget", "Volume", "Price", "FX", "Actual"], "values": [5.0, 0.4, 0.1, -0.6, 4.9], "totals": [0, 4], "source": "Source: FP&A"}, "right": ["FX cost $0.6M vs budget", "Volume beat offsets most of it", "  Pricing actions add $0.1M"]}},
+    {"layout": "title_only", "content": {"title": "Milestones for the next two quarters are on track", "body": {"steps": [
+      {"title": "Oct", "text": "APJ hires"}, {"title": "Nov", "text": "Partner launch"}, {"title": "Dec", "text": "Pricing live"}, {"title": "Jan", "text": "Market expansion"}], "style": "timeline"}}},
+    {"layout": "closing", "content": {"title": "Next steps", "body": ["Approve APJ hiring plan", "Confirm FX hedging policy"]}}
+  ]
+}

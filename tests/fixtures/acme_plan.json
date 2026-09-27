@@ -1,0 +1,17 @@
+{
+  "title": "Acme Q3 Performance",
+  "template": "acme",
+  "slides": [
+    {"layout": "cover", "content": {"title": "Q3 2026 performance review", "subtitle": "Executive committee | October 2026"}},
+    {"layout": "headline_only", "content": {"title": "Q3 revenue up 11% with margin stable", "body": {"kpis": [
+      {"value": "$4.9M", "label": "Q3 revenue", "delta": "+11% QoQ"},
+      {"value": "38.0%", "label": "Gross margin", "delta": "-1.2 pts"},
+      {"value": "+64%", "label": "Orders, 12 months", "delta": "+4.8% MoM"}], "source": "Source: sales.xlsx"}}},
+    {"layout": "headline_body", "content": {"title": "Orders grew every month this year", "content": {"type": "line", "categories": ["Oct 2025","Nov 2025","Dec 2025","Jan 2026","Feb 2026","Mar 2026","Apr 2026","May 2026","Jun 2026","Jul 2026","Aug 2026","Sep 2026"], "series": {"Orders": [1000,1075,1150,1165,1240,1315,1330,1405,1480,1495,1570,1645]}, "legend": false, "source": "Source: sales.xlsx, sheet Monthly"}}},
+    {"layout": "two_columns", "content": {"title": "Enterprise drives 55% of revenue", "left": {"type": "doughnut", "categories": ["Enterprise","Mid-market","SMB"], "series": {"Revenue share": [0.55,0.3,0.15]}, "number_format": "0%", "data_labels": true}, "right": ["Enterprise share up 4 pts YoY", "Mid-market stable", "SMB declining: review pricing"]}},
+    {"layout": "compare", "content": {"title": "EMEA leads, Americas lags", "body": "Revenue by region", "body2": "Budget bridge", "left": {"type": "bar", "categories": ["EMEA","APJ","Americas"], "series": {"Q3 revenue": [2100000,1500000,1300000]}, "number_format": "$#,##0.0,,\"M\"", "data_labels": true, "legend": false}, "right": {"type": "waterfall", "categories": ["Budget","Volume","Price","FX","Actual"], "values": [5.0,0.4,0.1,-0.6,4.9], "totals": [0,4], "number_format": "0.0", "data_labels": true, "source": "Source: FP&A"}}},
+    {"layout": "picture_with_caption", "content": {"title": "Pipeline dashboard, 30 Sep 2026", "picture": {"image": "dashboard.png", "fit": "contain"}, "body": "Weighted pipeline $12.4M, up 8% QoQ"}},
+    {"layout": "headline_only", "content": {"title": "Three moves to reach $5.5M in Q4", "body": {"steps": [{"title": "Price", "text": "Rebase SMB list prices"}, {"title": "Partners", "text": "Launch APJ partner program"}, {"title": "Retain", "text": "Enterprise renewal desk"}]}}},
+    {"layout": "chapter_divider", "content": {"title": "Next steps", "subtitle": "Decisions needed today"}}
+  ]
+}

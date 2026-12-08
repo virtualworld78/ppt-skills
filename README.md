@@ -1,8 +1,8 @@
 # ppt-skills: Sititech PowerPoint skill for Claude.ai / Claude Desktop
 
 An Agent Skill (`sititech-pptx`) that lets Claude build and edit **executive-grade (L1) PowerPoint decks** in the
-Claude.ai code-execution sandbox. There is no server to host. It is a fork of `../ppt-mcp`: the deterministic
-validator, renderer, charts and tables engine is kept, and the MCP/HTTP layer is replaced by CLI scripts that Claude runs.
+Claude.ai code-execution sandbox. There is no server to host. It started as an MCP server. The deterministic
+validator, renderer, charts and tables engine was kept, and the MCP/HTTP layer was replaced by CLI scripts that Claude runs.
 
 ## Capabilities
 
@@ -83,7 +83,7 @@ The scripts need python-pptx, pydantic 2, Pillow, lxml and matplotlib (plus open
 Claude.ai sandbox. `check_env.py` reports anything that is missing, along with the pip command to install it. Previews need LibreOffice
 (`soffice`) and use `pdftoppm` or `pypdfium2`. Without them the skill still builds decks and skips visual QA.
 
-## Differences from ppt-mcp
+## Differences from the original MCP server
 
 - There are no HTTP, MCP, auth, signed URLs or TTL cleanup. Files are delivered directly in the chat.
 - `add_image` / `capture_screenshot` are replaced by local file paths. Web screenshots are not supported, so users attach them.
@@ -94,7 +94,11 @@ Claude.ai sandbox. `check_env.py` reports anything that is missing, along with t
 
 ## Known limitations
 
-- Enforcement is instruction-based: SKILL.md tells Claude to always use the scripts. Check this in the pilot.
+- Enforcement is instruction-based: SKILL.md tells Claude to always use the scripts. Claude can still ignore them, so review the output.
 - SmartArt and OLE objects are copied as-is by `duplicate_slide`, and their text cannot be edited.
 - Image charts (combo, heatmap, gantt) are pictures. Everything else is native.
 - Text overflow is prevented by estimated character limits plus preview QA. PowerPoint autofit is not simulated.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
